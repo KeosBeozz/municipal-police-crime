@@ -1,0 +1,26 @@
+# Virtual environment (recreated by `uv sync`)
+.venv/
+
+# Generated Python files
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Intermediate saves (never needed: everything is rebuilt from data/raw/)
+*.pkl
+*.parquet
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Secrets
+.env

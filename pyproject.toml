@@ -1,0 +1,31 @@
+[project]
+name = "municipal-police-crime"
+version = "1.0.0"
+description = "Does more municipal police mean less recorded crime? 862 French communes, 2016-2023"
+readme = "README.md"
+authors = [
+    { name = "KeosBeozz", email = "ararwael@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "odfpy>=1.4.1",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "scipy>=1.18.1",
+    "xlrd>=2.0.2",
+]
+
+[build-system]
+requires = ["uv_build>=0.11,<0.14"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+]
+
+[tool.uv.build-backend]
+module-name = "police_crime"
